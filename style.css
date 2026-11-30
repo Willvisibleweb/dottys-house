@@ -1,46 +1,62 @@
-/* Hallmark · shape: Specimen Book · genre: editorial · theme: Specimen (deal 1/3, seed portfolio-dotty-house-georgian-b59e·a46d29ea·2026-11-30·r1) · job: join · draw: manual-no-node-draw
- * hero: Poster · nav: wordmark left, four section links right · footer: mast, wordmark over the links · imagery: the user's own photographs of the house and garden in hairline plates · signature: the house in blue sky set beside a poster headline
- * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the house band has no photographs yet so it carries type and a ruled table until her own room photos are added */
+/* Hallmark · shape: Custom Morris Garden · genre: editorial · theme: custom (William Morris, pastel cream and brass, by request) · job: join · draw: custom
+ * hero: Poster · nav: wordmark left, five section links right · footer: mast, wordmark over the links · imagery: the user's own photographs set in fine brass frames, with a hand-drawn vine border · signature: the brass vine border running between sections
+ * axes: light/humanist-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the hero image is a plain photograph and could carry more of the Morris pattern */
+/* Hallmark · dismissed 58 · the headline is Dotty's own tagline, written by her, so it keeps her nine words */
 @import url("./tokens.css");
 @import url("./base.css");
 
 /* nav */
 .site-nav { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-lg); }
-.wordmark { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-size: var(--text-xl); letter-spacing: var(--tracking-display); text-decoration: none; margin: 0; white-space: nowrap; }
+.wordmark { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 600; letter-spacing: var(--tracking-display); text-decoration: none; margin: 0; white-space: nowrap; }
 .site-nav nav, .site-footer nav { display: flex; flex-wrap: wrap; gap: var(--space-lg); }
-.site-nav nav a, .site-footer nav a { font-size: var(--text-sm); font-weight: 500; text-decoration-color: var(--color-accent); text-underline-offset: 0.18em; text-decoration-line: none; }
+.site-nav nav a, .site-footer nav a { font-size: var(--text-sm); font-weight: 500; text-decoration-color: var(--color-brass); text-underline-offset: 0.18em; text-decoration-line: none; }
 .site-nav nav a:hover, .site-footer nav a:hover, .rooms a:hover { text-decoration-line: underline; text-decoration-thickness: 2px; }
 
 /* controls */
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding-inline: var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card); font-weight: 500; text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
-.btn--primary { background: var(--color-ink); color: var(--color-paper); }
-.btn--primary:hover { background: var(--color-ink-2); }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding-inline: var(--space-lg); border: var(--rule-hair) solid var(--color-brass-deep); border-radius: var(--radius-card); font-weight: 500; text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-brass-deep); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-ink); border-color: var(--color-ink); }
 .btn--secondary { background: transparent; color: var(--color-ink); }
 .btn--secondary:hover { background: var(--color-paper-2); }
 .btn:active { background: var(--color-paper-3); color: var(--color-ink); }
-.btn--primary:active { background: var(--color-ink-2); color: var(--color-paper); }
+.btn--primary:active { background: var(--color-ink-2); color: var(--color-accent-ink); }
 a:active { text-decoration-thickness: 3px; }
 
-/* sections */
+/* sections and panels */
 .section { padding-block: var(--section-gap-s); }
+.panel { padding-block: var(--section-gap-s); }
+.panel--duck { background-color: var(--color-duck); background-image: url("images/morris-tile.svg"); background-size: 520px auto; background-position: center; }
+.panel--blush { background: var(--color-blush); }
 .section-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); margin-bottom: var(--space-2xl); align-items: end; }
 .section-head h2 { grid-column: 1 / span 6; }
 .section-head .lead { grid-column: 8 / span 5; }
+h1 { font-weight: 500; line-height: 1.02; }
+h2 { font-weight: 500; }
+
+/* the vine: a hand-drawn brass border that runs between sections */
+.vine { height: 72px; background: url("images/morris-border.svg") repeat-x center / auto 72px; }
 
 /* hero */
 .hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: end; padding-block: var(--space-xl) var(--space-2xl); min-height: calc(100svh - 96px); }
 .hero-text { grid-column: 1 / span 5; align-self: center; }
-.hero-text h1 { max-width: 9ch; font-size: clamp(3rem, 5.4vw, 5.25rem); font-variation-settings: "opsz" 96; }
+.hero-text h1 { max-width: 12ch; font-size: clamp(2.75rem, 5.2vw, 5rem); }
 .hero-text .lead { margin-top: var(--space-lg); }
 .hero-photo { grid-column: 6 / span 7; margin: 0; align-self: center; }
 .hero-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 
-/* photographs: colour stays, the garden is the content */
+/* photographs: colour stays, set in a fine brass frame */
 .photo { margin: 0; }
-.photo img { outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
-.photo figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.photo img { outline: var(--rule-hair) solid var(--color-brass); outline-offset: 6px; }
+.photo figcaption { margin-top: var(--space-md); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+
+/* about */
+.about { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+.about-head { grid-column: 1 / span 5; }
+.about-head .lead { margin-top: var(--space-lg); }
+.about-body { grid-column: 7 / span 6; display: grid; gap: var(--space-lg); font-size: var(--text-lg); line-height: 1.6; }
+.about-body p { max-width: 58ch; }
 
 /* garden plates */
 .plates { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
@@ -51,7 +67,7 @@ a:active { text-decoration-thickness: 3px; }
 .plate--d { grid-column: 6 / span 7; } .plate--d img { aspect-ratio: 4 / 3; }
 
 /* house band */
-.band { background: var(--color-ink); color: var(--color-paper); padding-block: var(--section-gap-s); }
+.band { background: var(--color-sage); color: var(--color-ink); padding-block: var(--section-gap-s); }
 .band-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
 .band-text { grid-column: 1 / span 5; grid-row: 1 / span 2; }
 .rooms { grid-row: 1; }
@@ -61,34 +77,39 @@ a:active { text-decoration-thickness: 3px; }
 .band-wide img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .band-photos { grid-column: 7 / span 6; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-xl); }
 .band-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.band .photo figcaption { color: var(--color-rule); }
 .rooms { grid-column: 7 / span 6; border-collapse: collapse; width: 100%; }
-.rooms thead tr { border-bottom: 3px double var(--color-rule-2); }
+.rooms thead tr { border-bottom: 3px double var(--color-brass); }
 .rooms th, .rooms td { text-align: left; padding: var(--space-md) 0; font-size: var(--text-md); }
-.rooms thead th { font-size: var(--text-sm); font-weight: 500; color: var(--color-rule); }
-.rooms tbody tr { border-bottom: var(--rule-hair) solid var(--color-ink-2); }
-.rooms tbody th { font-family: var(--font-display); font-size: var(--text-title); font-weight: var(--display-weight); }
-.rooms a { text-decoration-color: var(--color-paper); text-underline-offset: 0.18em; text-decoration-line: underline; text-decoration-thickness: 1px; }
+.rooms thead th { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.rooms tbody tr { border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.rooms tbody th { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; }
+.rooms a { text-decoration-color: var(--color-brass-deep); text-underline-offset: 0.18em; text-decoration-line: underline; text-decoration-thickness: 1px; }
 
 /* recipes */
-.recipes { padding-top: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: center; }
+.recipes { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: center; }
 .recipes-text { grid-column: 1 / span 6; }
 .recipes-text .lead { margin-top: var(--space-lg); }
+.recipes-text .btn { margin-top: var(--space-lg); }
 .recipes-photo { grid-column: 8 / span 4; }
 .recipes-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 
-/* contact */
-.contact { padding-block: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
-.contact .lead { margin-top: var(--space-lg); }
+/* sign-off and contact */
+.signoff { padding-block: var(--section-gap-s); text-align: center; }
+.signoff-text { margin-inline: auto; max-width: 22ch; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: var(--text-display-s); line-height: 1.12; letter-spacing: var(--tracking-display); text-wrap: balance; }
+.contact { padding-block: var(--section-gap-s); text-align: center; }
+.contact .lead { margin-top: var(--space-lg); margin-inline: auto; }
+.contact .actions { justify-content: center; }
+.contact h2 { margin-inline: auto; }
 
 /* footer */
-.site-footer { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.site-footer { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-2); }
 
 @media (max-width: 40rem) { .site-nav { flex-direction: column; align-items: flex-start; gap: var(--space-sm); } .site-nav nav { gap: var(--space-md); } }
 @media (max-width: 60rem) {
   .band-text, .rooms, .band-photos { grid-row: auto; }
   .hero { min-height: 0; align-items: start; }
-  .hero-text, .hero-photo, .section-head h2, .section-head .lead, .band-text, .rooms, .band-photos, .recipes-text, .recipes-photo { grid-column: 1 / -1; }
+  .hero-text, .hero-photo, .section-head h2, .section-head .lead, .about-head, .about-body, .band-text, .rooms, .band-photos, .recipes-text, .recipes-photo { grid-column: 1 / -1; }
   .plate--a, .plate--b, .plate--c, .plate--d { grid-column: 1 / -1; }
   .plate--b img, .plate--c img { aspect-ratio: 4 / 5; }
+  .vine { height: 56px; background-size: auto 56px; }
 }

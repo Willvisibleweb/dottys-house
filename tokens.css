@@ -9,14 +9,15 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(96.5% 0.016 82); --color-paper-2: oklch(93.5% 0.02 80); --color-paper-3: oklch(89% 0.024 78);
-  --color-ink: oklch(17% 0.012 60); --color-ink-2: oklch(28% 0.014 60); --color-muted: oklch(49% 0.014 65);
-  --color-rule: oklch(80% 0.018 75); --color-rule-2: oklch(66% 0.02 72);
-  --color-accent: oklch(45% 0.18 262); --color-accent-ink: oklch(97% 0.012 82); --color-focus: oklch(50% 0.18 262);
-  --color-guide: oklch(55% 0.16 262 / 0.5);
-  --font-display: "Bodoni Moda", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #F8F1E2; --color-paper-2: #F1E8D3; --color-paper-3: #E8DDC3;
+  --color-ink: #2C261F; --color-ink-2: #40382E; --color-muted: #6B6152;
+  --color-rule: #DCCDA9; --color-rule-2: #B9A06A;
+  --color-accent: #7A5F1C; --color-accent-ink: #FBF6EA; --color-focus: #7A5F1C;
+  --color-guide: #A98A3D;
+  --color-brass: #A98A3D; --color-brass-deep: #7A5F1C; --color-sage: #DDE6D6; --color-blush: #F3E2DB; --color-duck: #DBE7E4;
+  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "Geist Mono", ui-monospace, monospace;
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px;
   --shadow-card: none;
-  --tracking-display: -0.02em; --display-weight: 400; --display-optical: 96;
+  --tracking-display: -0.005em; --display-weight: 500; --display-optical: 96;
 }
